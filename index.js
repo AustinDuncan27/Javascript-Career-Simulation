@@ -31,7 +31,7 @@ const init = async () => {
   await getPuppies();
   rendorPlayers();
 };
-init();
+init();  
 // console.log(state.users);
 
 //create a li for each player
